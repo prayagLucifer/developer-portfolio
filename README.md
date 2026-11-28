@@ -1,53 +1,32 @@
 
-# Prayag Bhatia — Developer Portfolio
+# Hi, I'm Prayag Bhatia 👋
 
-> BCA Cyber Security Student | K.R. Mangalam University | First Year
+🎓 BCA Cyber Security Student at K.R. Mangalam University
 
----
+I'm interested in cybersecurity, ethical hacking, Linux, networking and secure software development. I enjoy learning through practical projects and hands-on labs.
 
-## Repository Index
+## 🛠️ Skills
 
-| Repository | Description | Tech Stack | Status |
-|------------|-------------|------------|--------|
-| cse103-lab-LAB3 | CSE103 lab — Git, APIs, Shell scripting | Git, Python, Bash | Active |
-| developer-portfolio | My personal portfolio index | Markdown | Active |
+| Category | Technologies |
+|---|---|
+| Cybersecurity | Ethical Hacking, OWASP Top 10 |
+| Operating Systems | Kali Linux, Red Hat |
+| Programming | Python, C, C++, SQL |
+| Web Development | HTML, CSS, JavaScript |
+| Tools | Git, GitHub, Wireshark |
+| Cloud | Google Cloud, Terraform |
 
----
+## 🚀 Featured Projects
 
-## Current Skills
+| Project | Description |
+|---|---|
+| [Developer Portfolio](https://github.com/prayagLucifer/developer-portfolio) | Linux, Bash, API integration and portfolio |
+| [Personal Portfolio](https://github.com/prayagLucifer/portfolio) | Personal web development project |
+| [CSE103 Lab](https://github.com/prayagLucifer/cse103-lab-LAB3) | Programming and lab exercises |
+| PhishGurad | Phishing awareness platform — in development |
 
-- Python
-- C
-- C++
-- HTML, CSS, JavaScript
-- Linux and Bash
-- Git and GitHub
-- Cyber Security Fundamentals
+## 🌐 Connect With Me
 
----
-
-## Learning Roadmap
-
-Currently focusing on:
-
-- Programming fundamentals
-- Data Structures
-- Linux Administration
-- Networking
-- Cyber Security
-- Web Security
-
----
-
-## Progress Tracker
-
-I will continue updating this repository
-with my academic projects, practicals,
-certifications, and technical achievements.
-
----
-
-## Connect With Me
-
-- GitHub: https://github.com/prayagLucifer
-- LinkedIn: https://www.linkedin.com/in/prayag-bhatia-1359513b7/
+- [LinkedIn](https://linkedin.com/in/prayag-bhatia-1359513b7)
+- [GitHub](https://github.com/prayagLucifer)
+- [Live Portfolio](https://prayaglucifer.github.io/developer-portfolio/)
