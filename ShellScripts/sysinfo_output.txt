@@ -1,0 +1,22 @@
+================================
+       SYSTEM INFORMATION
+================================
+Student Name: Prayag Bhatia
+Roll Number: 2601660004
+Date: Sat Nov 28 01:08:14 PM EST 2026
+
+CPU Model:
+ 13th Gen Intel(R) Core(TM) i7-13620H
+CPU Cores: 4
+
+Memory Information:
+Total Memory: 15Gi
+Used Memory: 1.3Gi
+
+Top 3 Processes by CPU Usage:
+    PID COMMAND         %CPU
+   1048 Xorg             4.5
+   4198 glycin-heif      2.5
+      1 systemd          1.2
+
+Report generated successfully.
