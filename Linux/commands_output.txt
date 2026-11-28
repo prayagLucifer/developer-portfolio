@@ -1,0 +1,100 @@
+PRETTY_NAME="Kali GNU/Linux Rolling"
+NAME="Kali GNU/Linux"
+VERSION_ID="2026.3"
+VERSION="2026.3"
+VERSION_CODENAME=kali-rolling
+ID=kali
+ID_LIKE=debian
+HOME_URL="https://www.kali.org/"
+SUPPORT_URL="https://forums.kali.org/"
+BUG_REPORT_URL="https://bugs.kali.org/"
+ANSI_COLOR="1;31"
+===== KERNEL =====
+Linux kali 7.1.5+kali-amd64 #1 SMP PREEMPT_DYNAMIC Kali 7.1.5-1kali1 (2026-07-29) x86_64 GNU/Linux
+===== HOME DIRECTORY =====
+total 232
+drwx------ 21 kali kali  4096 Nov 28 12:48 .
+drwxr-xr-x 11 root root  4096 Nov 25 02:36 ..
+-rw-r--r--  1 kali kali   220 Jun 16 10:30 .bash_logout
+-rw-r--r--  1 kali kali  5578 Jun 16 10:30 .bashrc
+-rw-r--r--  1 kali kali  3526 Jun 16 10:30 .bashrc.original
+drwx------  8 kali kali  4096 Aug 16 03:47 .BurpSuite
+drwxrwxr-x 15 kali kali  4096 Oct 17 01:11 .cache
+-rw-rw-r--  1 kali kali  1245 Nov 18 03:47 cert.pem
+drwxr-xr-x 16 kali kali  4096 Sep 15 00:54 .config
+drwxrwxr-x  2 kali kali  4096 Jul 18 13:37 data
+-rw-rw-r--  1 kali kali    12 Nov 16 23:33 decrypted.txt
+drwxr-xr-x  2 kali kali  4096 Jul 18 13:22 Desktop
+-rw-r--r--  1 kali kali    35 Jul 18 13:22 .dmrc
+drwxr-xr-x  2 kali kali  4096 Jul 18 13:22 Documents
+drwxr-xr-x  4 kali kali  4096 Oct 17 01:49 Downloads
+-rw-r--r--  1 kali kali 11759 Jun 16 10:30 .face
+lrwxrwxrwx  1 kali root     5 Jun 16 10:30 .face.icon -> .face
+-rw-rw-r--  1 kali kali     0 Jul 18 13:37 fileo
+drwx------  3 kali kali  4096 Jul 18 13:22 .gnupg
+-rw-------  1 kali kali     0 Jul 18 13:22 .ICEauthority
+drwxr-xr-x  4 kali kali  4096 Aug 16 03:41 .java
+-rw-rw-r--  1 kali kali    65 Nov 16 23:15 key.hex
+-rw-------  1 kali kali  1704 Nov 18 03:46 key.pem
+drwxr-xr-x  5 kali kali  4096 Jul 18 13:22 .local
+drwxrwxr-x  5 kali kali  4096 Jul 19 02:16 .mozilla
+-rw-rw-r--  1 kali kali    12 Nov 16 23:56 msg.dec
+-rw-rw-r--  1 kali kali   256 Nov 16 23:55 msg.enc
+-rw-rw-r--  1 kali kali    12 Nov 16 23:55 msg.txt
+drwxr-xr-x  2 kali kali  4096 Jul 18 13:22 Music
+-rw-r--r--  1 root root  1888 Oct  4 01:14 n.shankla.txt
+drwxr-xr-x  6 root root  4096 Aug 16 02:20 pentbox-1.8
+drwxr-xr-x  2 kali kali  4096 Nov  2 23:28 Pictures
+-rw-rw-r--  1 root root     0 Oct  9 11:16 prayag.txt
+-rw-rw-r--  1 kali kali     0 Nov 25 02:41 price_list.txt
+-rw-------  1 kali kali  1704 Nov 16 23:53 private.pem
+-rw-r--r--  1 kali kali   807 Jun 16 10:30 .profile
+drwxr-xr-x  2 kali kali  4096 Jul 18 13:22 Projects
+drwxr-xr-x  2 kali kali  4096 Jul 18 13:22 Public
+-rw-rw-r--  1 kali kali   451 Nov 16 23:54 public.pem
+-rw-rw-r--  1 kali kali   447 Nov 28 12:48 q1_kali_output.txt
+-rw-rw-r--  1 kali kali     0 Nov 25 02:41 salary_sheet.txt
+-rw-rw-r--  1 kali kali    32 Nov 16 23:21 secret.enc
+-rw-rw-r--  1 kali kali    14 Nov 18 03:32 secret.txt
+-rw-rw-r--  1 root root  2588 Aug  2 02:32 shell.php5
+drwx------  3 kali kali  4096 Jul 18 13:22 .ssh
+-rw-r--r--  1 kali kali     0 Aug  1 01:49 .sudo_as_admin_successful
+-rw-------  1 kali kali 12288 Jul 18 13:53 .swp
+drwxr-xr-x  2 kali kali  4096 Jul 18 13:22 Templates
+drwxr-xr-x  2 kali kali  4096 Jul 18 13:22 Videos
+-rw-------  1 kali kali   558 Jul 18 13:54 .viminfo
+-rw-------  1 kali kali    49 Nov 28 12:36 .Xauthority
+-rw-------  1 kali kali  4550 Nov 28 12:48 .xsession-errors
+-rw-------  1 kali kali  4828 Nov 25 03:37 .xsession-errors.old
+-rw-r--r--  1 kali kali   336 Jun 16 10:30 .zprofile
+-rw-------  1 kali kali  2915 Nov 25 03:41 .zsh_history
+-rw-r--r--  1 kali kali 10882 Jun 16 10:30 .zshrc
+===== TOP PROCESSES =====
+USER         PID %CPU %MEM    VSZ   RSS TTY      STAT START   TIME COMMAND
+root           1  2.8  0.1  27140 17016 ?        Ss   12:33   0:26 /sbin/init splash
+root           2  0.0  0.0      0     0 ?        S    12:33   0:00 [kthreadd]
+root           3  0.0  0.0      0     0 ?        S    12:33   0:00 [pool_workqueue_release]
+root           4  0.0  0.0      0     0 ?        I<   12:33   0:00 [kworker/R-rcu_gp]
+root           5  0.0  0.0      0     0 ?        I<   12:33   0:00 [kworker/R-sync_wq]
+root           6  0.0  0.0      0     0 ?        I<   12:33   0:00 [kworker/R-kvfree_rcu_reclaim]
+root           7  0.0  0.0      0     0 ?        I<   12:33   0:00 [kworker/R-slub_flushwq]
+root           8  0.0  0.0      0     0 ?        I<   12:33   0:00 [kworker/R-netns]
+root           9  0.1  0.0      0     0 ?        I    12:33   0:01 [kworker/0:0-cgroup_free]
+===== DISK USAGE =====
+Filesystem      Size  Used Avail Use% Mounted on
+udev            7.7G     0  7.7G   0% /dev
+tmpfs           1.6G  1.3M  1.6G   1% /run
+/dev/sda1        79G   33G   43G  44% /
+tmpfs           7.8G  4.0K  7.8G   1% /dev/shm
+none            1.0M     0  1.0M   0% /run/credentials/systemd-journald.service
+tmpfs           7.8G   72K  7.8G   1% /tmp
+none            1.0M     0  1.0M   0% /run/credentials/getty@tty1.service
+tmpfs           1.6G  108K  1.6G   1% /run/user/1000
+===== MEMORY =====
+               total        used        free      shared  buff/cache   available
+Mem:            15Gi       1.3Gi        12Gi        16Mi       1.8Gi        14Gi
+Swap:          953Mi          0B       953Mi
+===== STORAGE DEVICES =====
+NAME   MAJ:MIN RM  SIZE RO TYPE MOUNTPOINTS
+sda      8:0    0 80.1G  0 disk 
+└─sda1   8:1    0 80.1G  0 part /
